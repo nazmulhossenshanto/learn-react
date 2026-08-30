@@ -5,5 +5,5 @@ import tailwindcss from '@tailwindcss/vite'
 // https://vite.dev/config/
 export default defineConfig({
   plugins: [react() , tailwindcss()],
-  base: '/learn-react/'
+  base: '/https://github.com/nazmulhossenshanto/learn-react/'
 })
