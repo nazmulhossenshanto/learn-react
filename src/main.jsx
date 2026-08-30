@@ -5,7 +5,9 @@ import { createBrowserRouter } from "react-router";
 import { RouterProvider } from "react-router";
 import Root from './layout/Root';
 import Home from './component/Home';
+import Register from './component/Register';
 import Login from './component/Login';
+import AuthProvider from './context/AuthContext/AuthProvider';
 
 const router = createBrowserRouter([
   {
@@ -19,6 +21,10 @@ const router = createBrowserRouter([
       {
         path: 'login',
         element: <Login></Login>
+      },
+      {
+        path: 'register',
+        element: <Register></Register>
       }
     ]
   },
@@ -26,6 +32,9 @@ const router = createBrowserRouter([
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
+    <AuthProvider>
+
     <RouterProvider router={router}></RouterProvider>
+    </AuthProvider>
   </StrictMode>,
 )
