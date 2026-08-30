@@ -1,3 +1,7 @@
- .student{
-    border : 2px solid blue;
- }
+ nav a {
+  margin-right: 20px;
+}
+nav a.active {
+  color: red;
+  font-size : 30px;
+}
