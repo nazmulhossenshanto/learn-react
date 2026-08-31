@@ -4,9 +4,11 @@ import Navbar from "../component/Navbar"
  
 const Root = () => {
   return (
-    <div className="w-11/12 mx-auto my-10"> 
+    <div > 
     <Navbar></Navbar>
-        <Outlet></Outlet>
+        <section className="w-11/12 mx-auto my-10">
+          <Outlet></Outlet>
+        </section>
         </div>
   )
 }

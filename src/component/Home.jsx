@@ -1,10 +1,6 @@
-import { use } from "react"
-import { AuthContext } from "../context/AuthContext/AuthContext"
-
  
-const Home = () => {
-  const {name} = use(AuthContext);
-  console.log(name);
+
+const Home = () => { 
   return (
     <div>Home</div>
   )
