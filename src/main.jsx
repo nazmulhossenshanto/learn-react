@@ -8,6 +8,9 @@ import Home from './component/Home';
 import Register from './component/Register';
 import Login from './component/Login';
 import AuthProvider from './context/AuthContext/AuthProvider';
+import Profile from './component/Profile';
+import PrivateRoute from './Routes/PrivateRoute';
+import Dashboard from './component/Dashboard';
 
 const router = createBrowserRouter([
   {
@@ -25,6 +28,14 @@ const router = createBrowserRouter([
       {
         path: 'register',
         element: <Register></Register>
+      },
+      {
+        path: 'profile',
+        element: <PrivateRoute><Profile></Profile></PrivateRoute>
+      },
+      {
+        path: 'dashboard',
+        element: <PrivateRoute><Dashboard></Dashboard></PrivateRoute>
       }
     ]
   },
